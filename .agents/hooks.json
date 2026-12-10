@@ -1,0 +1,17 @@
+{
+    "agent-intelligence-capture": {
+        "enabled": true,
+        "PostToolUse": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "py -3 scripts/capture_event.py",
+                        "timeout": 15
+                    }
+                ]
+            }
+        ]
+    }
+}
